@@ -1,0 +1,54 @@
+body {
+  background-color: black;
+  color: white;
+  margin-left: 1em;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 4em;
+}
+
+.episodes-list {
+  grid-column: 1;
+}
+
+.episodes-details {
+  grid-column: 2;
+}
+
+ul {
+  padding-left: 0;
+}
+
+li {
+  font-size: 1.25em;
+  list-style-type: none;
+  padding-left: 1em;
+  padding-bottom: 0.3em;
+  padding-top: 0.5em;
+  border-bottom: 1px solid rgb(95, 95, 95);
+}
+
+h3 {
+  font-size: 1.25em;
+}
+
+p {
+  font-size: 1.1em;
+}
+
+button {
+  width: 65%;
+  height: 9%;
+  font-size: 1em;
+  border-radius: 4px;
+  border: 1px solid black;
+}
+
+.active-item {
+  background-color: rgb(95, 95, 95);
+}
